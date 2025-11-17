@@ -1,0 +1,3 @@
+Stock	Qty	Price	Total
+AAPL	700	180	126000
+Total Investment: 126000
